@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Mohd Harshad, Computer Science graduate and aspiring Software/Java Developer.">
+  <meta name="theme-color" content="#0b0d12">
+  <title>Mohd Harshad | Software Developer</title>
+  <style>
+    :root{--bg:#090b10;--panel:#11151e;--panel2:#151b26;--text:#f4f6fb;--muted:#a4adbd;--line:#252d3a;--accent:#8b9cff;--accent2:#b7c1ff;--green:#9be3c0;--max:1120px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1a2140 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#090b10d9;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.04em;font-size:1.15rem}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:25px;color:var(--muted);font-size:.9rem}.navlinks a:hover,.textlink:hover{color:var(--accent2)}
+    .menu{display:none;background:none;color:var(--text);border:1px solid var(--line);padding:8px 12px;border-radius:9px}
+    .hero{padding:100px 0 82px;display:grid;grid-template-columns:1.35fr .65fr;gap:55px;align-items:center;min-height:570px}
+    .eyebrow{color:var(--accent2);font-size:.78rem;text-transform:uppercase;letter-spacing:.18em;font-weight:750}
+    h1{font-size:clamp(3rem,7vw,5.6rem);line-height:.99;letter-spacing:-.075em;margin:20px 0}
+    h1 span{color:var(--accent)}.lead{max-width:650px;color:var(--muted);font-size:1.1rem}
+    .actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border-radius:11px;font-weight:700;border:1px solid var(--line);transition:.2s}
+    .primary{background:var(--accent);color:#0a0d17;border-color:var(--accent)}.primary:hover{transform:translateY(-2px);background:var(--accent2)}.secondary:hover{border-color:var(--accent)}
+    .hero-card{background:linear-gradient(145deg,#1b2232,#10141d);border:1px solid #ffffff17;border-radius:25px;padding:27px;box-shadow:0 25px 80px #0006}
+    .avatar{height:76px;width:76px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,#a8b4ff,#6675db);color:#101323;font-size:1.8rem;font-weight:900;letter-spacing:-.08em}
+    .hero-card h3{margin:18px 0 4px;font-size:1.3rem}.muted{color:var(--muted)}.status{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:.84rem;margin-top:17px}.dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+    .quick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:23px}.quick div{padding:13px;background:#ffffff08;border:1px solid #ffffff0d;border-radius:12px}.quick strong{display:block;font-size:1.15rem}.quick small{color:var(--muted)}
+    section{padding:78px 0;border-top:1px solid #ffffff10}.section-head{display:flex;justify-content:space-between;gap:25px;align-items:end;margin-bottom:30px}.kicker{color:var(--accent);font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800}h2{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.06em;margin:8px 0 0;line-height:1.1}.section-intro{max-width:470px;color:var(--muted);margin:0}
+    .about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:25px}.panel p{color:var(--muted);margin:0}.facts{display:grid;grid-template-columns:1fr 1fr;gap:12px}.fact{padding:17px;background:var(--panel2);border-radius:13px}.fact b{display:block;font-size:1.15rem}.fact span{font-size:.84rem;color:var(--muted)}
+    .skills{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill-group h3{margin:0 0 15px;font-size:1rem}.tags{display:flex;flex-wrap:wrap;gap:9px}.tag{font-size:.86rem;color:#dbe0ee;background:#20283a;border:1px solid #303b53;border-radius:8px;padding:7px 10px}
+    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.project{background:linear-gradient(150deg,#151b27,#10141c);border:1px solid var(--line);border-radius:18px;padding:23px;display:flex;flex-direction:column;min-height:235px}.project-top{display:flex;justify-content:space-between;gap:12px;align-items:center}.project h3{font-size:1.2rem;margin:17px 0 8px}.project p{color:var(--muted);margin:0 0 18px}.project .tags{margin-top:auto}.pill{font-size:.72rem;color:var(--accent2);border:1px solid #48537c;padding:5px 9px;border-radius:99px;white-space:nowrap}
+    .timeline{display:grid;gap:15px}.timeline-item{display:grid;grid-template-columns:190px 1fr;gap:25px;padding:23px;background:var(--panel);border:1px solid var(--line);border-radius:16px}.timeline-date{color:var(--accent2);font-size:.88rem;font-weight:700}.timeline-item h3{margin:0 0 5px}.timeline-item p{color:var(--muted);margin:0}
+    .education{display:grid;grid-template-columns:1fr 1fr;gap:15px}.edu{padding:22px;border:1px solid var(--line);background:var(--panel);border-radius:16px}.edu h3{margin:0 0 7px}.edu p{color:var(--muted);margin:0}.edu .meta{color:var(--accent2);font-size:.85rem;margin-top:12px}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:25px;align-items:center;background:linear-gradient(120deg,#171e30,#10141c);border:1px solid #303b53;border-radius:22px;padding:34px}.contact p{color:var(--muted)}.contact-links{display:flex;flex-wrap:wrap;gap:10px}
+    footer{padding:28px 0;color:var(--muted);font-size:.85rem}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding:75px 0 55px;gap:32px}.hero-card{max-width:480px}.navlinks{display:none;position:absolute;top:71px;left:0;right:0;padding:20px;background:#0d1018;flex-direction:column;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}.section-head{display:block}.section-intro{margin-top:14px}.about-grid,.skills,.cards,.education,.contact{grid-template-columns:1fr}.timeline-item{grid-template-columns:1fr;gap:8px}section{padding:60px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">MH<span>.</span></a>
+  <div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+  <button class="menu" id="menu" aria-label="Toggle navigation">Menu</button>
+</nav></div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Computer Science & Engineering Graduate</div>
+      <h1>Mohd<br><span>Harshad.</span></h1>
+      <p class="lead">Aspiring Software Developer focused on building a strong foundation in Java, Python, problem-solving and practical software development. Interested in creating useful, reliable applications and learning through hands-on projects.</p>
+      <div class="actions"><a class="btn primary" href="#projects">Explore my work <span>↗</span></a><a class="btn secondary" href="#contact">Get in touch</a></div>
+    </div>
+    <aside class="hero-card">
+      <div class="avatar">MH</div>
+      <h3>Software Developer</h3><div class="muted">Java • Python • SQL • Web Technologies</div>
+      <div class="status"><span class="dot"></span> Open to entry-level opportunities</div>
+      <div class="quick"><div><strong>B.Tech</strong><small>Computer Science</small></div><div><strong>2</strong><small>Internship experiences</small></div><div><strong>5+</strong><small>Academic / ML projects</small></div><div><strong>India</strong><small>Hyderabad, Telangana</small></div></div>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">01 / About</div><h2>A little about me</h2></div><p class="section-intro">A curious graduate building practical skills and looking for an opportunity to grow with a software team.</p></div>
+    <div class="about-grid">
+      <div class="panel"><p>I am a Computer Science and Engineering graduate from the Institute of Aeronautical Engineering, Hyderabad. My academic and internship work introduced me to Python, machine learning, natural language processing and data-focused problem solving. I am now focusing on software development roles, strengthening my Java and programming fundamentals, and improving through consistent hands-on practice. I value clear communication, teamwork and continuous learning.</p></div>
+      <div class="facts"><div class="fact"><b>Java</b><span>Target development stack</span></div><div class="fact"><b>Python</b><span>Programming & ML</span></div><div class="fact"><b>SQL</b><span>Database fundamentals</span></div><div class="fact"><b>Hyderabad</b><span>Location</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">02 / Skills</div><h2>Tools & technologies</h2></div><p class="section-intro">A snapshot of technologies covered in my coursework, internships and projects.</p></div>
+    <div class="skills">
+      <div class="panel skill-group"><h3>Programming</h3><div class="tags"><span class="tag">Java</span><span class="tag">Python</span><span class="tag">C</span><span class="tag">JavaScript</span><span class="tag">SQL</span></div></div>
+      <div class="panel skill-group"><h3>Web technologies</h3><div class="tags"><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span></div></div>
+      <div class="panel skill-group"><h3>Tools & concepts</h3><div class="tags"><span class="tag">Git</span><span class="tag">VS Code</span><span class="tag">Microsoft Azure</span><span class="tag">Machine Learning</span><span class="tag">NLP</span></div></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">03 / Projects</div><h2>Selected projects</h2></div><p class="section-intro">Project summaries based on my academic and internship work. Implementation links can be added when repositories are published.</p></div>
+    <div class="cards">
+      <article class="project"><div class="project-top"><span class="pill">Machine Learning</span><span class="muted">01</span></div><h3>Credit Card Fraud Detection</h3><p>Explored fraud classification using decision trees and random forests, with SMOTE to address class imbalance. Evaluated model performance using classification metrics.</p><div class="tags"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span class="tag">SMOTE</span></div></article>
+      <article class="project"><div class="project-top"><span class="pill">Machine Learning</span><span class="muted">02</span></div><h3>Customer Churn Prediction</h3><p>Built a customer churn prediction workflow using logistic regression and feature engineering, assessing results with metrics including precision, F1 and AUC-ROC.</p><div class="tags"><span class="tag">Python</span><span class="tag">Logistic Regression</span><span class="tag">Feature Engineering</span></div></article>
+      <article class="project"><div class="project-top"><span class="pill">NLP</span><span class="muted">03</span></div><h3>Movie Genre Classification</h3><p>Worked on a text-based multi-class classification task to predict movie genres from textual information using natural language processing techniques.</p><div class="tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Classification</span></div></article>
+      <article class="project"><div class="project-top"><span class="pill">NLP</span><span class="muted">04</span></div><h3>Spam SMS Detection</h3><p>Academic NLP project focused on identifying spam messages from SMS text through text preprocessing and classification.</p><div class="tags"><span class="tag">Python</span><span class="tag">NLP</span><span class="tag">Text Classification</span></div></article>
+      <article class="project"><div class="project-top"><span class="pill">Application / AI</span><span class="muted">05</span></div><h3>NLP Chatbot</h3><p>Explored a chatbot concept using natural language processing to interpret user input and provide relevant responses.</p><div class="tags"><span class="tag">Python</span><span class="tag">NLP</span></div></article>
+      <article class="project"><div class="project-top"><span class="pill">In progress</span><span class="muted">06</span></div><h3>AeroSaga – Drone Mission Control</h3><p>Developing an autonomous drone mission-control project using Temporal.io. This project is currently in progress; implementation details and repository will be added as milestones are completed.</p><div class="tags"><span class="tag">Temporal.io</span><span class="tag">Workflow Orchestration</span><span class="tag">In Progress</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">04 / Experience</div><h2>Internship experience</h2></div><p class="section-intro">Virtual internship experience in data science and machine learning.</p></div>
+    <div class="timeline">
+      <div class="timeline-item"><div class="timeline-date">May – June 2024</div><div><h3>Machine Learning Intern · CodSoft</h3><p>Worked on machine learning tasks including movie genre classification, credit card fraud detection and customer churn prediction. Applied classification approaches, feature engineering and model evaluation techniques.</p></div></div>
+      <div class="timeline-item"><div class="timeline-date">July 2023</div><div><h3>Data Science Intern · NSIC</h3><p>Completed a virtual internship involving data science and natural language processing concepts, including work with an NLP pipeline.</p></div></div>
+    </div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">05 / Education</div><h2>Academic background</h2></div></div>
+    <div class="education">
+      <div class="edu"><h3>B.Tech – Computer Science & Engineering</h3><p>Institute of Aeronautical Engineering, Hyderabad</p><div class="meta">2022 – 2026 · CGPA: 7.1</div></div>
+      <div class="edu"><h3>Intermediate</h3><p>Sri Gayatri Junior College</p><div class="meta">2020 – 2022 · 83%</div></div>
+      <div class="edu"><h3>Secondary School</h3><p>School education</p><div class="meta">GPA: 10.0</div></div>
+      <div class="edu"><h3>Certification</h3><p>Microsoft Azure Industry-Focused Cloud Computing</p><div class="meta">Certification</div></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="contact"><div><div class="kicker">06 / Contact</div><h2>Let's build something useful.</h2><p>I’m interested in entry-level Software Developer and Java Developer opportunities. Feel free to connect with me.</p></div>
+      <div class="contact-links">
+        <a class="btn primary" href="mailto:YOUR_EMAIL@example.com">Email me ↗</a>
+        <a class="btn secondary" href="https://www.linkedin.com/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+        <a class="btn secondary" href="https://github.com/" target="_blank" rel="noreferrer">GitHub ↗</a>
+      </div>
+      <p style="grid-column:1/-1;font-size:.82rem;margin:0">Before publishing: replace the email, LinkedIn and GitHub links with your actual profile details.</p>
+    </div>
+  </div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Mohd Harshad. All rights reserved.</span><span>Designed as a personal developer portfolio.</span></div></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  const menu = document.getElementById('menu'), links = document.getElementById('navlinks');
+  menu.addEventListener('click',()=>links.classList.toggle('open'));
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>links.classList.remove('open')));
+</script>
+</body>
+</html>
